@@ -1,0 +1,5 @@
+requests
+pymupdf
+pandas
+pydantic
+tqdm

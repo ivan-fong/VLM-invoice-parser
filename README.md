@@ -1,10 +1,8 @@
 # Local Multi-Page Invoice Parser with Vision LLMs
 
-A robust, local-first Python pipeline designed to extract structured data from complex, multi-page PDF invoices using local Vision Large Language Models (VLMs) via Ollama. 
+A local-first Python pipeline designed to extract structured data from complex, multi-page PDF invoices using local Vision Large Language Models (VLMs) via Ollama. 
 
 The processing pipeline that guarantees **100% data privacy**—no data ever leaves your machine, and nothing is sent to the cloud.
-
----
 
 ## 🚀 Key Features
 
@@ -17,8 +15,6 @@ The processing pipeline that guarantees **100% data privacy**—no data ever lea
 * **Data Integrity Checks:**
   * **Pydantic Validation:** Strict runtime schema enforcement using Pydantic models to guarantee downstream database compatibility.
   * **Mathematical Auditing:** Performs a programmatic cross-check comparing the sum of extracted line items against the extracted grand total, flagging any discrepancies instantly.
-
----
 
 ## ⚙️ Configuration & Deployment
 ### 📋 Prerequisites
@@ -39,7 +35,6 @@ http://localhost:11434/api/generate
 
 * ⚠️ Important Connection Note: If your local AI model is hosted on a separate machine, a home server/NAS (e.g., via Docker or Proxmox), or an external GPU cluster, ensure you update the endpoint URL in the script to reflect your host's actual IP address and port (e.g., http://192.168.1.50:11434/api/generate).
 
----
 
 ## 🏃 Running the Script
 
@@ -55,7 +50,6 @@ uv run parse_invoice.py
 pip install pandas pydantic pymupdf requests tqdm
 python parse_invoice.py
 ```
----
 
 ## 🛠️ Input / Output
 
